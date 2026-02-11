@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simple CityCare logo (keeps file small and editable) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#0d6efd"/>
+      <stop offset="1" stop-color="#0069d9"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#g)"/>
+  <g transform="translate(30,28)" fill="#fff">
+    <rect x="18" y="6" width="12" height="36" rx="2"/>
+    <rect x="6" y="18" width="36" height="12" rx="2"/>
+    <rect x="12" y="0" width="12" height="12" rx="2"/>
+    <rect x="24" y="12" width="12" height="12" rx="2"/>
+  </g>
+  <title>CityCare Hospital</title>
+</svg>

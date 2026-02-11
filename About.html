@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About - CityCare Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes slideInLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes slideInRight {
+      from {
+        opacity: 0;
+        transform: translateX(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes glow {
+      0%, 100% {
+        box-shadow: 0 0 10px rgba(13, 110, 253, 0.5);
+      }
+      50% {
+        box-shadow: 0 0 20px rgba(13, 110, 253, 0.8);
+      }
+    }
+
+    body{
+      background:#f8fbff;
+      font-family: Arial;
+    }
+
+    .navbar{ background:#0d6efd; }
+    .navbar a{ color:white !important; }
+      .navbar{ background:#0d6efd; padding:0.6rem 1rem; box-shadow: 0 2px 6px rgba(13,110,253,0.12); }
+      .navbar a, .navbar .nav-link{ color:white !important; }
+      .nav-link.active { font-weight:600; text-decoration:underline; text-underline-offset:6px; }
+
+    .page-header{
+      background:#0d6efd;
+      color:white;
+      padding:40px;
+      text-align:center;
+      animation: fadeIn 0.8s ease-out;
+        background: linear-gradient(90deg,#0d6efd,#0069d9);
+        border-radius:8px;
+        box-shadow: 0 6px 20px rgba(13,110,253,0.12);
+        margin-bottom:20px;
+    }
+
+    .card{
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      animation: slideInRight 0.8s ease-out;
+      transition: all 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 10px 30px rgba(13, 110, 253, 0.3);
+    }
+
+    .section-title{
+      color:#0d6efd;
+      font-weight:bold;
+      margin-bottom:15px;
+      animation: slideInLeft 0.6s ease-out;
+    }
+
+    .navbar-brand img{ height:40px; }
+
+    .about-image{ width:100%; border-radius:10px; box-shadow: 0 8px 30px rgba(13,110,253,0.08); }
+
+    footer{
+      background:#0d6efd;
+      color:white;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="Home.html">
+        <img src="logo.svg" alt="CityCare Hospital logo">
+        <span class="ms-2 d-none d-md-inline fw-bold">CityCare Hospital</span>
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="department.html">Departments</a></li>
+          <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<div class="page-header">
+  <h2>About Our Hospital</h2>
+  <p>Trusted healthcare since 2005</p>
+</div>
+
+<section class="container my-1">
+  <div class="row">
+    <div class="col-md-6">
+      <h4 class="section-title">Who We Are</h4>
+      <p style="font-size: 0.9rem;">
+        CityCare Hospital is a multi-specialty hospital providing quality medical treatment with modern technology and experienced doctors. Our goal is to provide safe, affordable and compassionate healthcare to every patient Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam ipsa vitae nostrum temporibus autem aliquam nam tempore dolorum quis cupiditate veritatis omnis laborum impedit, a quidem, facilis velit qui sapiente sunt quam doloremque. Distinctio praesentium saepe, amet eaque consequuntur quisquam ratione! Sequi amet perferendis ut inventore totam cupiditate vel, ex perspiciatis nemo a nobis quas nesciunt omnis eos quaerat autem. Voluptas neque nemo libero nulla optio, aut aspernatur incidunt, nihil veniam quis maxime ullam, possimus ea quaerat reprehenderit consequuntur ipsum excepturi? Molestiae, repudiandae expedita, at atque quam rem, magnam veniam consectetur excepturi architecto minima ad. Alias repellendus ducimus aliquam molestias!.
+      </p>
+    </div>
+
+    <div class="col-md-6">
+      <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef" alt="Hospital" class="about-image mb-2" style="height: 200px; object-fit: cover; border-radius: 10px; width: 100%;">
+      <div class="card p-2">
+        <h5 style="font-size: 1rem; margin-bottom: 0.5rem;">Hospital Highlights</h5>
+        <ul class="list-unstyled" style="font-size: 0.85rem;">
+          <li>✓ 200+ Bed Capacity</li>
+          <li>✓ 24/7 Emergency & ICU</li>
+          <li>✓ Modern Operation Theatres</li>
+          <li>✓ Qualified Nursing Staff</li>
+          <li>✓ Cashless Insurance Facility</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-1">
+  <div class="row">
+    <div class="col-md-6 mb-2">
+      <div class="card p-2">
+        <h5 class="section-title mb-2">Our Mission</h5>
+        <p style="font-size: 0.85rem; margin: 0;">
+          To provide high quality healthcare with respect, care and responsibility using advanced medical services.
+        </p>
+      </div>
+    </div>
+
+    <div class="col-md-6 mb-2">
+      <div class="card p-2">
+        <h5 class="section-title mb-2">Our Vision</h5>
+        <p style="font-size: 0.85rem; margin: 0;">
+          To become the most trusted hospital by delivering excellent treatment and patient centered services.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-1">
+  <h4 class="section-title text-center">Core Values</h4>
+  <div class="row mt-2">
+    <div class="col-md-6 col-lg-3 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">🤝 Care & Respect</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">We treat every patient with dignity and compassion.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">🛡️ Patient Safety</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Safety is our highest priority in all medical procedures.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">
+👥 Team Work</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Dedicated team coordinated for better patient outcomes.</p>
+      </div>
+    </div>
+    <div class="col-md-6 col-lg-3 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">📋 Transparency</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Clear communication about treatment and costs always.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-1">
+  <h4 class="section-title text-center">Our Journey</h4>
+  <div class="row mt-2">
+    <div class="col-md-6 mb-2">
+      <div class="card p-2">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">📅 Founded in 2005</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Started with a vision to provide affordable healthcare to the community.</p>
+      </div>
+    </div>
+    <div class="col-md-6 mb-2">
+      <div class="card p-2">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">🏫 Expansion in 2010</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Added new departments and state-of-the-art equipment.</p>
+      </div>
+    </div>
+    <div class="col-md-6 mb-2">
+      <div class="card p-2">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">🎖️ Awards in 2015</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Recognized for excellence in healthcare delivery and patient satisfaction.</p>
+      </div>
+    </div>
+    <div class="col-md-6 mb-2">
+      <div class="card p-2">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">🚀 Digital Transformation 2020</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Implemented online consultations and digital health records.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-1">
+  <h4 class="section-title text-center">Why Trust CityCare Hospital?</h4>
+  <div class="row mt-2">
+    <div class="col-md-4 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">20+ Years of Experience</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Decades of trusted healthcare service to the community.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">50,000+ Patients Treated</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Successfully treated thousands of patients with excellent results.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-2">
+      <div class="card p-2 text-center">
+        <h6 style="font-size: 0.95rem; margin: 0.2rem 0;">100+ Medical Staff</h6>
+        <p style="font-size: 0.85rem; margin: 0.1rem 0;">Experienced doctors and nurses dedicated to patient care.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#0d6efd; color:white; margin-top:40px;">
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold mb-3">CityCare Hospital</h5>
+          <p>Providing quality healthcare with modern technology and compassionate care.</p>
+          <p><small>Building healthier communities since 2005</small></p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold mb-3">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="Home.html" style="color:white; text-decoration:none;">Home</a></li>
+            <li><a href="About.html" style="color:white; text-decoration:none;">About Us</a></li>
+            <li><a href="department.html" style="color:white; text-decoration:none;">Departments</a></li>
+            <li><a href="doctors.html" style="color:white; text-decoration:none;">Our Doctors</a></li>
+            <li><a href="Facilities.html" style="color:white; text-decoration:none;">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold mb-3">Services</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" style="color:white; text-decoration:none;">Emergency Care</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">OPD Services</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">Surgery</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">ICU</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold mb-3">Contact Us</h6>
+          <p><strong>Address:</strong> MG Road, New Delhi</p>
+          <p><strong>Emergency:</strong> <a href="tel:108" style="color:white;">108</a> (24/7)</p>
+          <p><strong>Helpline:</strong> <a href="tel:+919876543210" style="color:white;">+91 9876543210</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@citycare.com" style="color:white;">info@citycare.com</a></p>
+        </div>
+      </div>
+
+      <hr style="background:rgba(255,255,255,0.3);">
+
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0">© 2025 CityCare Hospital. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0">
+            <a href="#" style="color:white; text-decoration:none; margin-right:15px;">Privacy Policy</a>
+            <a href="#" style="color:white; text-decoration:none; margin-right:15px;">Terms</a>
+            <a href="contact.html" style="color:white; text-decoration:none;">Contact</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

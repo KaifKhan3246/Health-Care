@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Departments - CityCare Hospital</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+body{ background:#f8fbff; font-family:Arial; }
+.navbar{ background:#0d6efd; padding:0.6rem 1rem; box-shadow: 0 2px 6px rgba(13,110,253,0.12); }
+.navbar a, .navbar .nav-link{ color:white !important; }
+.nav-link.active { font-weight:600; text-decoration:underline; text-underline-offset:6px; }
+
+.navbar-brand img{ height:40px; }
+
+.dept-icon{ display:inline-block; width:36px; height:36px; border-radius:50%; background:linear-gradient(90deg,#0d6efd,#0069d9); color:white; text-align:center; line-height:36px; margin-right:10px; font-weight:700; }
+
+.page-header{
+  background:#0d6efd;
+  color:white;
+  padding:40px;
+  text-align:center;
+  animation: fadeIn 0.8s ease-out;
+}
+
+.card{
+  border-radius:10px;
+  box-shadow:0 0 10px rgba(0,0,0,0.1);
+  margin-bottom:20px;
+  animation: slideInUp 0.8s ease-out;
+  transition: all 0.4s ease;
+}
+
+.card:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.card:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.card:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(13, 110, 253, 0.3);
+}
+
+.card:hover .section-title {
+  color: #0056b3;
+}
+
+.section-title{
+  color:#0d6efd;
+  font-weight:bold;
+  animation: slideInLeft 0.6s ease-out;
+  transition: all 0.3s ease;
+}
+
+footer{ background:#0d6efd; color:white; }
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+  <a class="navbar-brand" href="Home.html">
+    <img src="logo.svg" alt="CityCare Hospital logo">
+    <span class="ms-2 d-none d-md-inline fw-bold">CityCare Hospital</span>
+  </a>
+
+  <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="menu">
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+      <li class="nav-item"><a class="nav-link active" href="department.html">Departments</a></li>
+      <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+      <li class="nav-item"><a class="nav-link" href="Facilities.html">Facilities</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</div>
+</nav>
+
+<div class="page-header">
+  <h2>Medical Departments</h2>
+  <p>Specialized treatment by expert doctors</p>
+</div>
+
+<section class="container my-2">
+
+<div class="row">
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">❤️ Cardiology</h5>
+<p>Complete heart care including ECG, angiography, angioplasty and treatment of heart diseases with modern equipment.</p>
+<ul class="list-unstyled">
+<li>✓ ECG & Echocardiography</li>
+<li>✓ Heart Surgery & Angioplasty</li>
+<li>✓ BP Management</li>
+<li>✓ Experienced Cardiologists</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">🦴 Orthopedics</h5>
+<p>Treatment of bone fractures, joint pain and sports injuries by experienced orthopedic surgeons.</p>
+<ul class="list-unstyled">
+<li>✓ Fracture Care & Treatment</li>
+<li>✓ Knee & Hip Replacement</li>
+<li>✓ Arthroscopy Surgery</li>
+<li>✓ Physiotherapy Services</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">👶 Pediatrics</h5>
+<p>Child specialists providing vaccination, nutrition guidance and treatment for infants and children.</p>
+<ul class="list-unstyled">
+<li>✓ Vaccination Programs</li>
+<li>✓ Child ICU & NICU</li>
+<li>✓ Growth & Development</li>
+<li>✓ Pediatric Surgery</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">🧠 Neurology</h5>
+<p>Treatment for brain and nerve related diseases like migraine, epilepsy and stroke.</p>
+<ul class="list-unstyled">
+<li>✓ Migraine Treatment</li>
+<li>✓ Stroke Management</li>
+<li>✓ Epilepsy Care</li>
+<li>✓ Neuro Surgery</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">♀️ Gynecology</h5>
+<p>Complete care for women health, pregnancy and maternity services with expert gynecologists.</p>
+<ul class="list-unstyled">
+<li>✓ Antenatal Care</li>
+<li>✓ Normal & Cesarean Delivery</li>
+<li>✓ Women's Health Services</li>
+<li>✓ Fertility Treatment</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">✚ General Medicine</h5>
+<p>Treatment for fever, diabetes, blood pressure and daily health problems by experienced physicians.</p>
+<ul class="list-unstyled">
+<li>✓ Diabetes Management</li>
+<li>✓ Hypertension Treatment</li>
+<li>✓ Fever & Infection Care</li>
+<li>✓ Health Screening</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">🫁 Pulmonology</h5>
+<p>Specialized care for respiratory and lung diseases with modern diagnostic facilities.</p>
+<ul class="list-unstyled">
+<li>✓ Asthma & COPD Care</li>
+<li>✓ Chest X-ray & CT</li>
+<li>✓ Bronchoscopy Services</li>
+<li>✓ Allergy Testing</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">🔬 Oncology</h5>
+<p>Comprehensive cancer treatment including chemotherapy, radiation and surgical oncology.</p>
+<ul class="list-unstyled">
+<li>✓ Chemotherapy</li>
+<li>✓ Radiation Therapy</li>
+<li>✓ Cancer Surgery</li>
+<li>✓ Supportive Care</li>
+</ul>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4 mb-3">
+<div class="card p-3">
+<h5 class="section-title">👁️ Ophthalmology</h5>
+<p>Eye care services including cataract surgery, cornea treatment and vision correction.</p>
+<ul class="list-unstyled">
+<li>✓ Cataract Surgery</li>
+<li>✓ Lasik Eye Surgery</li>
+<li>✓ Diabetic Retinopathy Care</li>
+<li>✓ Vision Correction</li>
+</ul>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section class="container my-2">
+  <h4 class="section-title text-center">Why Choose Our Departments?</h4>
+  <div class="row mt-4">
+    <div class="col-md-4 mb-3">
+      <div class="card p-3 text-center">
+        <h6>Expert Specialists</h6>
+        <p>Senior doctors with years of experience in their specializations.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card p-3 text-center">
+        <h6>Modern Equipment</h6>
+        <p>Latest technology and equipment for accurate diagnosis and treatment.</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="card p-3 text-center">
+        <h6>Affordable Rates</h6>
+        <p>Quality healthcare at reasonable prices with insurance support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer style="background:#0d6efd; color:white; margin-top:40px;">
+    <div class="container py-5">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-3 mb-4">
+          <h5 class="fw-bold mb-3">CityCare Hospital</h5>
+          <p>Providing quality healthcare with modern technology and compassionate care.</p>
+          <p><small>Building healthier communities since 2005</small></p>
+        </div>
+
+        <div class="col-md-3 mb-4">
+          <h6 class="fw-bold mb-3">Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="Home.html" style="color:white; text-decoration:none;">Home</a></li>
+            <li><a href="About.html" style="color:white; text-decoration:none;">About Us</a></li>
+            <li><a href="department.html" style="color:white; text-decoration:none;">Departments</a></li>
+            <li><a href="doctors.html" style="color:white; text-decoration:none;">Our Doctors</a></li>
+            <li><a href="Facilities.html" style="color:white; text-decoration:none;">Facilities</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-2 mb-4">
+          <h6 class="fw-bold mb-3">Services</h6>
+          <ul class="list-unstyled">
+            <li><a href="#" style="color:white; text-decoration:none;">Emergency Care</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">OPD Services</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">Surgery</a></li>
+            <li><a href="#" style="color:white; text-decoration:none;">ICU</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <h6 class="fw-bold mb-3">Contact Us</h6>
+          <p><strong>Address:</strong> MG Road, New Delhi</p>
+          <p><strong>Emergency:</strong> <a href="tel:108" style="color:white;">108</a> (24/7)</p>
+          <p><strong>Helpline:</strong> <a href="tel:+919876543210" style="color:white;">+91 9876543210</a></p>
+          <p><strong>Email:</strong> <a href="mailto:info@citycare.com" style="color:white;">info@citycare.com</a></p>
+        </div>
+      </div>
+
+      <hr style="background:rgba(255,255,255,0.3);">
+
+      <div class="row">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0">© 2025 CityCare Hospital. All rights reserved.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0">
+            <a href="#" style="color:white; text-decoration:none; margin-right:15px;">Privacy Policy</a>
+            <a href="#" style="color:white; text-decoration:none; margin-right:15px;">Terms</a>
+            <a href="contact.html" style="color:white; text-decoration:none;">Contact</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
